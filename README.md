@@ -1,6 +1,14 @@
-# PT. ADI DHARMA ABADI Website
+# PT. ADI DHARMA ABADI — Company Profile Website (2026 Revamp)
 
-Proyek ini berisi situs statis PT. ADI DHARMA ABADI yang siap diunggah ke cPanel tanpa proses build tambahan.
+Situs profil perusahaan resmi **PT. Adi Dharma Abadi** berbasis HTML5, Vanilla CSS, dan Vanilla JavaScript yang siap diunggah langsung ke cPanel maupun di-deploy ke GitHub Pages tanpa proses build tambahan.
+
+## Cakupan Materi (Sesuai Company Profile 2026)
+- **Identitas & Logo Resmi**: Markah geometris `ADA` (SVG vektor) dan lambang perisai `PT. ADI DHARMA ABADI`.
+- **Profil & Sejarah**: Berdiri di Bogor berdasarkan Akta Notaris Muhammad Hanafi, S.H., Nomor 44 tanggal 18 Juni 2010 (mulai komersial Januari 2011).
+- **Pimpinan Perusahaan (Direksi & Komisaris)**: Megawati, SH (Komisaris Utama), Eddy Effendy Lubis, SH (Komisaris), dan Edy Budi Rahardjo (Direktur), beserta bagan Struktur Organisasi lengkap.
+- **Legalitas & 19 Sertifikat Resmi**: 14 dokumen izin operasional (NIB OSS RBA, SIO Satpam Polri 2024, PKP, NPWP, ABUJAPI, APKLINDO, KADIN, BPJS, WLKP, P2K3), 5 sertifikat ISO (9001, 14001, 45001, 37001, 27001), 6 sertifikat kompetensi BNSP, dan 3 ijazah Polri (Gada Pratama, Madya, Utama).
+- **Layanan, SOP & Sistem Digital**: SOP Satuan Pengamanan, Cleaning Service, Sopir/Driver, Pranata Jamuan/Pramusaji, alur penanganan masalah, Rapat Tinjauan Manajemen (RTM), serta sistem aplikasi **SATUAN KOMANDO / ADA GROUP** (Absensi GPS, Geofencing, Selfie & E-Patrol Incident Report).
+- **Portofolio 2016–2025**: Direktori interaktif 50 kontrak pekerjaan beserta dokumentasi 16 gedung instansi klien.
 
 ## Struktur Folder
 ```
@@ -13,33 +21,29 @@ assets/
     main.js
     validate.js
   images/
-    placeholder.png
-favicon.ico
-favicon.png
-manifest.json
-robots.txt
-sitemap.xml
-.htaccess
+    brand/
+    leadership/
+    hero/
+    digital/
+    certificates/
+    team/
+    clients/
+  docs/
+    Company-Profile-PT-Adi-Dharma-Abadi-2026.pdf
 index.html
-(tentang-kami.html, layanan.html, sektor.html, galeri.html, karier.html, kontak.html, kebijakan-privasi.html, syarat-ketentuan.html)
+tentang-kami.html
+layanan.html
+sektor.html
+galeri.html
+karier.html
+kontak.html
+kebijakan-privasi.html
+syarat-ketentuan.html
 mailer.php
+.htaccess
 ```
 
-## Penggunaan
-- Edit konten HTML sesuai kebutuhan.
-- Ganti gambar di `assets/images/` dengan gambar dari `https://adidharmaabadi.co.id` atau placeholder.
-- Atur kredensial SMTP di `mailer.php` dan ganti file PHPMailer di `lib/PHPMailer/` dengan versi asli.
-
 ## Deploy ke cPanel
-1. Login cPanel → File Manager.
-2. Unggah seluruh isi repositori ke `public_html/`.
-3. Isi konfigurasi SMTP pada `mailer.php`.
-4. Aktifkan SSL (AutoSSL), lalu buka `.htaccess` dan aktifkan blok force HTTPS.
-5. Pastikan Email Deliverability (SPF/DKIM) sudah benar.
-
-## Optimasi
-- Kompres gambar sebelum upload.
-- Cache dan header keamanan sudah diatur di `.htaccess`.
-
-## Catatan
-Sertakan kebijakan privasi dan syarat ketentuan sesuai kebutuhan perusahaan.
+1. Unggah seluruh isi repositori ke `public_html/`.
+2. Sesuaikan kredensial SMTP domain pada `mailer.php` (opsional; formulir sudah memiliki fallback otomatis ke email resmi `adidharmaabadipt@gmail.com`).
+3. Aktifkan blok Force HTTPS pada `.htaccess` setelah AutoSSL aktif.

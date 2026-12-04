@@ -1,9 +1,16 @@
 {
- "name":"PT. ADI DHARMA ABADI",
- "short_name":"ADA",
- "icons":[{"src":"favicon.png","sizes":"192x192","type":"image/png"}],
- "start_url":"/index.html",
- "display":"standalone",
- "background_color":"#ffffff",
- "theme_color":"#0EA5E9"
+  "name": "PT. Adi Dharma Abadi — Manajemen Gedung, Cleaning Service & Satuan Pengamanan",
+  "short_name": "PT. ADA",
+  "description": "Penyedia jasa Cleaning Service, Satuan Pengamanan, Sopir/Driver, Pranata Jamuan/Pramusaji, dan Manajemen Gedung sejak 2010.",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0A102E",
+  "theme_color": "#29166F"
 }

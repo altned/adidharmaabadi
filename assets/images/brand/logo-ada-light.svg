@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 204" role="img" aria-label="PT. Adi Dharma Abadi Logo">
+  <g fill="#FFFFFF">
+    <polygon points="9,79 143.5,79 171.5,196 9,196"/>
+    <polygon points="220.5,7 293.5,79 265.5,196 175.5,196 147.5,79"/>
+    <polygon points="297.5,79 431,79 431,196 269.5,196"/>
+  </g>
+  <g fill="#121B4A" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="108" text-anchor="middle">
+    <text x="86" y="176">A</text>
+    <text x="220.5" y="176">D</text>
+    <text x="355" y="176">A</text>
+  </g>
+</svg>

@@ -4,7 +4,7 @@ use PHPMailer\PHPMailer\Exception;
 require __DIR__.'/lib/PHPMailer/Exception.php';
 require __DIR__.'/lib/PHPMailer/PHPMailer.php';
 require __DIR__.'/lib/PHPMailer/SMTP.php';
-$to='<<<EMAIL_TUJUAN>>>';
+$to='adidharmaabadipt@gmail.com';
 $from='<<<EMAIL_PENGIRIM_DOMAIN_SAMA>>>';
 $host='<<<SMTP_HOST_CPANEL>>>';
 $username='<<<SMTP_USERNAME>>>';
@@ -23,14 +23,14 @@ try{
  $mail->Password=$password;
  $mail->SMTPSecure=$port==465?'ssl':'tls';
  $mail->Port=$port;
- $mail->setFrom($from,'Website ADA');
+ $mail->setFrom($from,'Website PT. Adi Dharma Abadi');
  $mail->addAddress($to);
- $mail->Subject='Lead Website - PT. ADI DHARMA ABADI';
+ $mail->Subject='Permintaan Proposal Website - PT. ADI DHARMA ABADI';
  $mail->Body=$body;
  $mail->send();
  echo 'sukses';
 }catch(Exception $e){
- if(@mail($to,'Lead Website - PT. ADI DHARMA ABADI',$body,'From: '.$from)){
+ if(@mail($to,'Permintaan Proposal Website - PT. ADI DHARMA ABADI',$body,'From: '.$from)){
   echo 'sukses';
  }else{
   echo 'gagal';
