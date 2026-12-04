@@ -8,6 +8,7 @@ addEventListener('scroll',sc,{passive:true});sc();pw.onclick=()=>scrollTo({top:0
 $('.bur').onclick=()=>$('nav').classList.toggle('on');$$('nav a').forEach(a=>a.onclick=()=>$('nav').classList.remove('on'));
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 $$('[data-a]').forEach(e=>io.observe(e));
+const tl=$('.tl'),tf=$('.tl-line i');function tls(){if(!tl)return;const r=tl.getBoundingClientRect(),p=Math.min(Math.max((innerHeight*.6-r.top)/r.height,0),1);tf.style.height=p*100+'%'}addEventListener('scroll',tls,{passive:true});tls();
 const co=new IntersectionObserver(e=>e.forEach(x=>{if(!x.isIntersecting)return;co.unobserve(x.target);const el=x.target,n=+el.dataset.n,t0=performance.now();
 (function f(t){const p=Math.min((t-t0)/1800,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
 $$('[data-n]').forEach(e=>co.observe(e));
